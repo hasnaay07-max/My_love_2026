@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى عمري ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+        body {
+            margin: 0; padding: 0;
+            background: #000;
+            background-image: radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+                              radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px);
+            background-size: 550px 550px, 350px 350px;
+            color: white; font-family: 'Cairo', sans-serif;
+            display: flex; align-items: center; justify-content: center;
+            min-height: 100vh; text-align: center; overflow-x: hidden;
+        }
+
+        .container { width: 90%; max-width: 450px; padding: 20px; z-index: 10; }
+
+        /* شاشة الدخول */
+        #login-page { background: rgba(0,0,0,0.8); padding: 30px; border-radius: 20px; border: 1px solid #ff4d6d; }
+        #login-page h1 { font-size: 1.6rem; color: #ff4d6d; margin-bottom: 20px; }
+        input { 
+            width: 80%; padding: 15px; border-radius: 10px; border: none; 
+            margin-bottom: 20px; font-size: 1.2rem; text-align: center;
+        }
+        .btn-main {
+            background: #ff4d6d; color: white; border: none; padding: 12px 30px;
+            border-radius: 25px; font-size: 1.2rem; cursor: pointer; width: 100%;
+        }
+
+        /* صفحات المحتوى */
+        .content-section { display: none; animation: fadeIn 1s ease-in-out; }
+        .active { display: block; }
+        
+        .romance-text { 
+            font-size: 1.15rem; line-height: 1.9; color: #eee; 
+            text-align: justify; background: rgba(255, 77, 109, 0.05);
+            padding: 20px; border-radius: 15px; border-right: 4px solid #ff4d6d;
+            margin-top: 20px;
+        }
+        
+        .profile-img {
+            width: 100%; max-width: 280px; border-radius: 20px;
+            border: 3px solid #ff4d6d; margin: 20px auto;
+            box-shadow: 0 0 25px rgba(255, 77, 109, 0.5);
+        }
+
+        .next-btn { color: #ff4d6d; text-decoration: underline; cursor: pointer; display: block; margin-top: 20px; font-weight: bold; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        
+        /* القلوب المتحركة */
+        .heart { position: fixed; top: -10%; font-size: 20px; color: #ff4d6d; user-select: none; pointer-events: none; animation: fall linear forwards; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="login-page">
+            <h1>أدخل التاريخ المميز ❤️</h1>
+            <p style="font-size: 0.9rem; margin-bottom: 15px;">اليوم اللي بدأ فيه كل حاجة حلوة بيننا..</p>
+            <input type="text" id="passwordInput
